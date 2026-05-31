@@ -3,33 +3,123 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 77;
+	objectVersion = 60;
 	objects = {
+
+/* Begin PBXBuildFile section */
+		30BE50CE2FCCDEBB00ED4307 /* privacy_policy.md in Resources */ = {isa = PBXBuildFile; fileRef = 30BE50C12FCCDEBB00ED4307 /* privacy_policy.md */; };
+		30BE50CF2FCCDEBB00ED4307 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 30BE50C42FCCDEBB00ED4307 /* Assets.xcassets */; };
+		30BE50D12FCCDEBB00ED4307 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 30BE50C82FCCDEBB00ED4307 /* LaunchScreen.storyboard */; };
+		30BE50D22FCCDEBB00ED4307 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 30BE50CA2FCCDEBB00ED4307 /* Main.storyboard */; };
+		30BE50D32FCCDEBB00ED4307 /* AppCells.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50812FCCDEBB00ED4307 /* AppCells.swift */; };
+		30BE50D42FCCDEBB00ED4307 /* AppDesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50832FCCDEBB00ED4307 /* AppDesignSystem.swift */; };
+		30BE50D52FCCDEBB00ED4307 /* AchievementBannerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50852FCCDEBB00ED4307 /* AchievementBannerView.swift */; };
+		30BE50D62FCCDEBB00ED4307 /* AppBackgroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50862FCCDEBB00ED4307 /* AppBackgroundView.swift */; };
+		30BE50D72FCCDEBB00ED4307 /* FloatingActionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50872FCCDEBB00ED4307 /* FloatingActionButton.swift */; };
+		30BE50D82FCCDEBB00ED4307 /* ShakeEffect.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50882FCCDEBB00ED4307 /* ShakeEffect.swift */; };
+		30BE50D92FCCDEBB00ED4307 /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50892FCCDEBB00ED4307 /* ShareSheet.swift */; };
+		30BE50DA2FCCDEBB00ED4307 /* SuccessOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE508A2FCCDEBB00ED4307 /* SuccessOverlay.swift */; };
+		30BE50DB2FCCDEBB00ED4307 /* AppExternalLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE508C2FCCDEBB00ED4307 /* AppExternalLink.swift */; };
+		30BE50DC2FCCDEBB00ED4307 /* Achievement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE508E2FCCDEBB00ED4307 /* Achievement.swift */; };
+		30BE50DD2FCCDEBB00ED4307 /* Book.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE508F2FCCDEBB00ED4307 /* Book.swift */; };
+		30BE50DE2FCCDEBB00ED4307 /* Note.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50902FCCDEBB00ED4307 /* Note.swift */; };
+		30BE50DF2FCCDEBB00ED4307 /* NoteFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50912FCCDEBB00ED4307 /* NoteFilter.swift */; };
+		30BE50E02FCCDEBB00ED4307 /* NoteTemplate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50922FCCDEBB00ED4307 /* NoteTemplate.swift */; };
+		30BE50E12FCCDEBB00ED4307 /* ReadingSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50932FCCDEBB00ED4307 /* ReadingSession.swift */; };
+		30BE50E22FCCDEBB00ED4307 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50942FCCDEBB00ED4307 /* Theme.swift */; };
+		30BE50E32FCCDEBB00ED4307 /* ThemeNote.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50952FCCDEBB00ED4307 /* ThemeNote.swift */; };
+		30BE50E42FCCDEBB00ED4307 /* TabRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50972FCCDEBB00ED4307 /* TabRouter.swift */; };
+		30BE50E52FCCDEBB00ED4307 /* NotificationNames.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50992FCCDEBB00ED4307 /* NotificationNames.swift */; };
+		30BE50E62FCCDEBB00ED4307 /* ExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE509B2FCCDEBB00ED4307 /* ExportService.swift */; };
+		30BE50E72FCCDEBB00ED4307 /* FeedbackService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE509C2FCCDEBB00ED4307 /* FeedbackService.swift */; };
+		30BE50E82FCCDEBB00ED4307 /* AppStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE509E2FCCDEBB00ED4307 /* AppStorage.swift */; };
+		30BE50E92FCCDEBB00ED4307 /* AchievementsGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50A12FCCDEBB00ED4307 /* AchievementsGridView.swift */; };
+		30BE50EA2FCCDEBB00ED4307 /* BookNotesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50A32FCCDEBB00ED4307 /* BookNotesView.swift */; };
+		30BE50EB2FCCDEBB00ED4307 /* BookNotesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50A42FCCDEBB00ED4307 /* BookNotesViewModel.swift */; };
+		30BE50EC2FCCDEBB00ED4307 /* NoteEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50A52FCCDEBB00ED4307 /* NoteEditorView.swift */; };
+		30BE50ED2FCCDEBB00ED4307 /* NoteFilterSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50A62FCCDEBB00ED4307 /* NoteFilterSheet.swift */; };
+		30BE50EE2FCCDEBB00ED4307 /* NotesContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50A72FCCDEBB00ED4307 /* NotesContainerView.swift */; };
+		30BE50EF2FCCDEBB00ED4307 /* InsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50A92FCCDEBB00ED4307 /* InsightsView.swift */; };
+		30BE50F02FCCDEBB00ED4307 /* InsightsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50AA2FCCDEBB00ED4307 /* InsightsViewModel.swift */; };
+		30BE50F12FCCDEBB00ED4307 /* ThemeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50AB2FCCDEBB00ED4307 /* ThemeDetailView.swift */; };
+		30BE50F22FCCDEBB00ED4307 /* BookDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50AD2FCCDEBB00ED4307 /* BookDetailView.swift */; };
+		30BE50F32FCCDEBB00ED4307 /* BookEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50AE2FCCDEBB00ED4307 /* BookEditorView.swift */; };
+		30BE50F42FCCDEBB00ED4307 /* MyBooksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50AF2FCCDEBB00ED4307 /* MyBooksView.swift */; };
+		30BE50F52FCCDEBB00ED4307 /* MyBooksViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50B02FCCDEBB00ED4307 /* MyBooksViewModel.swift */; };
+		30BE50F62FCCDEBB00ED4307 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50B22FCCDEBB00ED4307 /* OnboardingView.swift */; };
+		30BE50F72FCCDEBB00ED4307 /* ReadingSessionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50B42FCCDEBB00ED4307 /* ReadingSessionView.swift */; };
+		30BE50F82FCCDEBB00ED4307 /* ReadingSessionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50B52FCCDEBB00ED4307 /* ReadingSessionViewModel.swift */; };
+		30BE50F92FCCDEBB00ED4307 /* PrivacyPolicyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50B72FCCDEBB00ED4307 /* PrivacyPolicyView.swift */; };
+		30BE50FA2FCCDEBB00ED4307 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50B82FCCDEBB00ED4307 /* SettingsView.swift */; };
+		30BE50FB2FCCDEBB00ED4307 /* ThemeEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50BA2FCCDEBB00ED4307 /* ThemeEditorView.swift */; };
+		30BE50FC2FCCDEBB00ED4307 /* ThemeOrganizerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50BB2FCCDEBB00ED4307 /* ThemeOrganizerView.swift */; };
+		30BE50FD2FCCDEBB00ED4307 /* ThemeOrganizerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50BC2FCCDEBB00ED4307 /* ThemeOrganizerViewModel.swift */; };
+		30BE50FE2FCCDEBB00ED4307 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50BF2FCCDEBB00ED4307 /* MainTabView.swift */; };
+		30BE50FF2FCCDEBB00ED4307 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50C32FCCDEBB00ED4307 /* AppDelegate.swift */; };
+		30BE51002FCCDEBB00ED4307 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50C52FCCDEBB00ED4307 /* ContentView.swift */; };
+		30BE51012FCCDEBB00ED4307 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50CB2FCCDEBB00ED4307 /* SceneDelegate.swift */; };
+		30BE51022FCCDEBB00ED4307 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30BE50CC2FCCDEBB00ED4307 /* ViewController.swift */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		30BE4EF12FCC8BD200ED4307 /* 195VexoriaDream.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = 195VexoriaDream.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		30BE50812FCCDEBB00ED4307 /* AppCells.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCells.swift; sourceTree = "<group>"; };
+		30BE50832FCCDEBB00ED4307 /* AppDesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDesignSystem.swift; sourceTree = "<group>"; };
+		30BE50852FCCDEBB00ED4307 /* AchievementBannerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementBannerView.swift; sourceTree = "<group>"; };
+		30BE50862FCCDEBB00ED4307 /* AppBackgroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppBackgroundView.swift; sourceTree = "<group>"; };
+		30BE50872FCCDEBB00ED4307 /* FloatingActionButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingActionButton.swift; sourceTree = "<group>"; };
+		30BE50882FCCDEBB00ED4307 /* ShakeEffect.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShakeEffect.swift; sourceTree = "<group>"; };
+		30BE50892FCCDEBB00ED4307 /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSheet.swift; sourceTree = "<group>"; };
+		30BE508A2FCCDEBB00ED4307 /* SuccessOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuccessOverlay.swift; sourceTree = "<group>"; };
+		30BE508C2FCCDEBB00ED4307 /* AppExternalLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppExternalLink.swift; sourceTree = "<group>"; };
+		30BE508E2FCCDEBB00ED4307 /* Achievement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Achievement.swift; sourceTree = "<group>"; };
+		30BE508F2FCCDEBB00ED4307 /* Book.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Book.swift; sourceTree = "<group>"; };
+		30BE50902FCCDEBB00ED4307 /* Note.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Note.swift; sourceTree = "<group>"; };
+		30BE50912FCCDEBB00ED4307 /* NoteFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteFilter.swift; sourceTree = "<group>"; };
+		30BE50922FCCDEBB00ED4307 /* NoteTemplate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteTemplate.swift; sourceTree = "<group>"; };
+		30BE50932FCCDEBB00ED4307 /* ReadingSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingSession.swift; sourceTree = "<group>"; };
+		30BE50942FCCDEBB00ED4307 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		30BE50952FCCDEBB00ED4307 /* ThemeNote.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeNote.swift; sourceTree = "<group>"; };
+		30BE50972FCCDEBB00ED4307 /* TabRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabRouter.swift; sourceTree = "<group>"; };
+		30BE50992FCCDEBB00ED4307 /* NotificationNames.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationNames.swift; sourceTree = "<group>"; };
+		30BE509B2FCCDEBB00ED4307 /* ExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportService.swift; sourceTree = "<group>"; };
+		30BE509C2FCCDEBB00ED4307 /* FeedbackService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedbackService.swift; sourceTree = "<group>"; };
+		30BE509E2FCCDEBB00ED4307 /* AppStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStorage.swift; sourceTree = "<group>"; };
+		30BE50A12FCCDEBB00ED4307 /* AchievementsGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsGridView.swift; sourceTree = "<group>"; };
+		30BE50A32FCCDEBB00ED4307 /* BookNotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookNotesView.swift; sourceTree = "<group>"; };
+		30BE50A42FCCDEBB00ED4307 /* BookNotesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookNotesViewModel.swift; sourceTree = "<group>"; };
+		30BE50A52FCCDEBB00ED4307 /* NoteEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteEditorView.swift; sourceTree = "<group>"; };
+		30BE50A62FCCDEBB00ED4307 /* NoteFilterSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteFilterSheet.swift; sourceTree = "<group>"; };
+		30BE50A72FCCDEBB00ED4307 /* NotesContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesContainerView.swift; sourceTree = "<group>"; };
+		30BE50A92FCCDEBB00ED4307 /* InsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsView.swift; sourceTree = "<group>"; };
+		30BE50AA2FCCDEBB00ED4307 /* InsightsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsViewModel.swift; sourceTree = "<group>"; };
+		30BE50AB2FCCDEBB00ED4307 /* ThemeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeDetailView.swift; sourceTree = "<group>"; };
+		30BE50AD2FCCDEBB00ED4307 /* BookDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookDetailView.swift; sourceTree = "<group>"; };
+		30BE50AE2FCCDEBB00ED4307 /* BookEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookEditorView.swift; sourceTree = "<group>"; };
+		30BE50AF2FCCDEBB00ED4307 /* MyBooksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyBooksView.swift; sourceTree = "<group>"; };
+		30BE50B02FCCDEBB00ED4307 /* MyBooksViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyBooksViewModel.swift; sourceTree = "<group>"; };
+		30BE50B22FCCDEBB00ED4307 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		30BE50B42FCCDEBB00ED4307 /* ReadingSessionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingSessionView.swift; sourceTree = "<group>"; };
+		30BE50B52FCCDEBB00ED4307 /* ReadingSessionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingSessionViewModel.swift; sourceTree = "<group>"; };
+		30BE50B72FCCDEBB00ED4307 /* PrivacyPolicyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivacyPolicyView.swift; sourceTree = "<group>"; };
+		30BE50B82FCCDEBB00ED4307 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		30BE50BA2FCCDEBB00ED4307 /* ThemeEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeEditorView.swift; sourceTree = "<group>"; };
+		30BE50BB2FCCDEBB00ED4307 /* ThemeOrganizerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeOrganizerView.swift; sourceTree = "<group>"; };
+		30BE50BC2FCCDEBB00ED4307 /* ThemeOrganizerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeOrganizerViewModel.swift; sourceTree = "<group>"; };
+		30BE50BF2FCCDEBB00ED4307 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		30BE50C12FCCDEBB00ED4307 /* privacy_policy.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = privacy_policy.md; sourceTree = "<group>"; };
+		30BE50C32FCCDEBB00ED4307 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		30BE50C42FCCDEBB00ED4307 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		30BE50C52FCCDEBB00ED4307 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		30BE50C62FCCDEBB00ED4307 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		30BE50C72FCCDEBB00ED4307 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		30BE50C92FCCDEBB00ED4307 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		30BE50CB2FCCDEBB00ED4307 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		30BE50CC2FCCDEBB00ED4307 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		881D7319D1EE2D89F1A3751C /* Pods-195VexoriaDream.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-195VexoriaDream.release.xcconfig"; path = "Target Support Files/Pods-195VexoriaDream/Pods-195VexoriaDream.release.xcconfig"; sourceTree = "<group>"; };
+		89BADB7025FB29A0F223C8CA /* Pods-195VexoriaDream.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-195VexoriaDream.debug.xcconfig"; path = "Target Support Files/Pods-195VexoriaDream/Pods-195VexoriaDream.debug.xcconfig"; sourceTree = "<group>"; };
+		CB86F57815206BC0F8DD8E39 /* Pods_195VexoriaDream.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_195VexoriaDream.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		30BE4F032FCC8BD400ED4307 /* Exceptions for "195VexoriaDream" folder in "195VexoriaDream" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 30BE4EF02FCC8BD200ED4307 /* 195VexoriaDream */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		30BE4EF32FCC8BD200ED4307 /* 195VexoriaDream */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				30BE4F032FCC8BD400ED4307 /* Exceptions for "195VexoriaDream" folder in "195VexoriaDream" target */,
-			);
-			path = 195VexoriaDream;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		30BE4EEE2FCC8BD200ED4307 /* Frameworks */ = {
@@ -42,11 +132,22 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		06AB131AB107DDA356CACA4C /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				89BADB7025FB29A0F223C8CA /* Pods-195VexoriaDream.debug.xcconfig */,
+				881D7319D1EE2D89F1A3751C /* Pods-195VexoriaDream.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 		30BE4EE82FCC8BD200ED4307 = {
 			isa = PBXGroup;
 			children = (
-				30BE4EF32FCC8BD200ED4307 /* 195VexoriaDream */,
+				30BE50CD2FCCDEBB00ED4307 /* 195VexoriaDream */,
 				30BE4EF22FCC8BD200ED4307 /* Products */,
+				06AB131AB107DDA356CACA4C /* Pods */,
+				573FD2E2F38D9A3C1FE0CB07 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -58,6 +159,242 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		30BE50822FCCDEBB00ED4307 /* Cells */ = {
+			isa = PBXGroup;
+			children = (
+				30BE50812FCCDEBB00ED4307 /* AppCells.swift */,
+			);
+			path = Cells;
+			sourceTree = "<group>";
+		};
+		30BE50842FCCDEBB00ED4307 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				30BE50832FCCDEBB00ED4307 /* AppDesignSystem.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		30BE508B2FCCDEBB00ED4307 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				30BE50822FCCDEBB00ED4307 /* Cells */,
+				30BE50842FCCDEBB00ED4307 /* Design */,
+				30BE50852FCCDEBB00ED4307 /* AchievementBannerView.swift */,
+				30BE50862FCCDEBB00ED4307 /* AppBackgroundView.swift */,
+				30BE50872FCCDEBB00ED4307 /* FloatingActionButton.swift */,
+				30BE50882FCCDEBB00ED4307 /* ShakeEffect.swift */,
+				30BE50892FCCDEBB00ED4307 /* ShareSheet.swift */,
+				30BE508A2FCCDEBB00ED4307 /* SuccessOverlay.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		30BE508D2FCCDEBB00ED4307 /* Constants */ = {
+			isa = PBXGroup;
+			children = (
+				30BE508C2FCCDEBB00ED4307 /* AppExternalLink.swift */,
+			);
+			path = Constants;
+			sourceTree = "<group>";
+		};
+		30BE50962FCCDEBB00ED4307 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				30BE508E2FCCDEBB00ED4307 /* Achievement.swift */,
+				30BE508F2FCCDEBB00ED4307 /* Book.swift */,
+				30BE50902FCCDEBB00ED4307 /* Note.swift */,
+				30BE50912FCCDEBB00ED4307 /* NoteFilter.swift */,
+				30BE50922FCCDEBB00ED4307 /* NoteTemplate.swift */,
+				30BE50932FCCDEBB00ED4307 /* ReadingSession.swift */,
+				30BE50942FCCDEBB00ED4307 /* Theme.swift */,
+				30BE50952FCCDEBB00ED4307 /* ThemeNote.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		30BE50982FCCDEBB00ED4307 /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				30BE50972FCCDEBB00ED4307 /* TabRouter.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		30BE509A2FCCDEBB00ED4307 /* Notifications */ = {
+			isa = PBXGroup;
+			children = (
+				30BE50992FCCDEBB00ED4307 /* NotificationNames.swift */,
+			);
+			path = Notifications;
+			sourceTree = "<group>";
+		};
+		30BE509D2FCCDEBB00ED4307 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				30BE509B2FCCDEBB00ED4307 /* ExportService.swift */,
+				30BE509C2FCCDEBB00ED4307 /* FeedbackService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		30BE509F2FCCDEBB00ED4307 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				30BE509E2FCCDEBB00ED4307 /* AppStorage.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		30BE50A02FCCDEBB00ED4307 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				30BE508B2FCCDEBB00ED4307 /* Components */,
+				30BE508D2FCCDEBB00ED4307 /* Constants */,
+				30BE50962FCCDEBB00ED4307 /* Models */,
+				30BE50982FCCDEBB00ED4307 /* Navigation */,
+				30BE509A2FCCDEBB00ED4307 /* Notifications */,
+				30BE509D2FCCDEBB00ED4307 /* Services */,
+				30BE509F2FCCDEBB00ED4307 /* Storage */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		30BE50A22FCCDEBB00ED4307 /* Achievements */ = {
+			isa = PBXGroup;
+			children = (
+				30BE50A12FCCDEBB00ED4307 /* AchievementsGridView.swift */,
+			);
+			path = Achievements;
+			sourceTree = "<group>";
+		};
+		30BE50A82FCCDEBB00ED4307 /* BookNotes */ = {
+			isa = PBXGroup;
+			children = (
+				30BE50A32FCCDEBB00ED4307 /* BookNotesView.swift */,
+				30BE50A42FCCDEBB00ED4307 /* BookNotesViewModel.swift */,
+				30BE50A52FCCDEBB00ED4307 /* NoteEditorView.swift */,
+				30BE50A62FCCDEBB00ED4307 /* NoteFilterSheet.swift */,
+				30BE50A72FCCDEBB00ED4307 /* NotesContainerView.swift */,
+			);
+			path = BookNotes;
+			sourceTree = "<group>";
+		};
+		30BE50AC2FCCDEBB00ED4307 /* Insights */ = {
+			isa = PBXGroup;
+			children = (
+				30BE50A92FCCDEBB00ED4307 /* InsightsView.swift */,
+				30BE50AA2FCCDEBB00ED4307 /* InsightsViewModel.swift */,
+				30BE50AB2FCCDEBB00ED4307 /* ThemeDetailView.swift */,
+			);
+			path = Insights;
+			sourceTree = "<group>";
+		};
+		30BE50B12FCCDEBB00ED4307 /* MyBooks */ = {
+			isa = PBXGroup;
+			children = (
+				30BE50AD2FCCDEBB00ED4307 /* BookDetailView.swift */,
+				30BE50AE2FCCDEBB00ED4307 /* BookEditorView.swift */,
+				30BE50AF2FCCDEBB00ED4307 /* MyBooksView.swift */,
+				30BE50B02FCCDEBB00ED4307 /* MyBooksViewModel.swift */,
+			);
+			path = MyBooks;
+			sourceTree = "<group>";
+		};
+		30BE50B32FCCDEBB00ED4307 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				30BE50B22FCCDEBB00ED4307 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		30BE50B62FCCDEBB00ED4307 /* ReadingSession */ = {
+			isa = PBXGroup;
+			children = (
+				30BE50B42FCCDEBB00ED4307 /* ReadingSessionView.swift */,
+				30BE50B52FCCDEBB00ED4307 /* ReadingSessionViewModel.swift */,
+			);
+			path = ReadingSession;
+			sourceTree = "<group>";
+		};
+		30BE50B92FCCDEBB00ED4307 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				30BE50B72FCCDEBB00ED4307 /* PrivacyPolicyView.swift */,
+				30BE50B82FCCDEBB00ED4307 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		30BE50BD2FCCDEBB00ED4307 /* ThemeOrganizer */ = {
+			isa = PBXGroup;
+			children = (
+				30BE50BA2FCCDEBB00ED4307 /* ThemeEditorView.swift */,
+				30BE50BB2FCCDEBB00ED4307 /* ThemeOrganizerView.swift */,
+				30BE50BC2FCCDEBB00ED4307 /* ThemeOrganizerViewModel.swift */,
+			);
+			path = ThemeOrganizer;
+			sourceTree = "<group>";
+		};
+		30BE50BE2FCCDEBB00ED4307 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				30BE50A22FCCDEBB00ED4307 /* Achievements */,
+				30BE50A82FCCDEBB00ED4307 /* BookNotes */,
+				30BE50AC2FCCDEBB00ED4307 /* Insights */,
+				30BE50B12FCCDEBB00ED4307 /* MyBooks */,
+				30BE50B32FCCDEBB00ED4307 /* Onboarding */,
+				30BE50B62FCCDEBB00ED4307 /* ReadingSession */,
+				30BE50B92FCCDEBB00ED4307 /* Settings */,
+				30BE50BD2FCCDEBB00ED4307 /* ThemeOrganizer */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		30BE50C02FCCDEBB00ED4307 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				30BE50BF2FCCDEBB00ED4307 /* MainTabView.swift */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		30BE50C22FCCDEBB00ED4307 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				30BE50C12FCCDEBB00ED4307 /* privacy_policy.md */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		30BE50CD2FCCDEBB00ED4307 /* 195VexoriaDream */ = {
+			isa = PBXGroup;
+			children = (
+				30BE50A02FCCDEBB00ED4307 /* Core */,
+				30BE50BE2FCCDEBB00ED4307 /* Features */,
+				30BE50C02FCCDEBB00ED4307 /* Main */,
+				30BE50C22FCCDEBB00ED4307 /* Resources */,
+				30BE50C32FCCDEBB00ED4307 /* AppDelegate.swift */,
+				30BE50C42FCCDEBB00ED4307 /* Assets.xcassets */,
+				30BE50C52FCCDEBB00ED4307 /* ContentView.swift */,
+				30BE50C62FCCDEBB00ED4307 /* Info.plist */,
+				30BE50C82FCCDEBB00ED4307 /* LaunchScreen.storyboard */,
+				30BE50CA2FCCDEBB00ED4307 /* Main.storyboard */,
+				30BE50CB2FCCDEBB00ED4307 /* SceneDelegate.swift */,
+				30BE50CC2FCCDEBB00ED4307 /* ViewController.swift */,
+			);
+			path = 195VexoriaDream;
+			sourceTree = "<group>";
+		};
+		573FD2E2F38D9A3C1FE0CB07 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				CB86F57815206BC0F8DD8E39 /* Pods_195VexoriaDream.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -65,6 +402,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 30BE4F042FCC8BD400ED4307 /* Build configuration list for PBXNativeTarget "195VexoriaDream" */;
 			buildPhases = (
+				924F532634B6CD3EDABB11C2 /* [CP] Check Pods Manifest.lock */,
 				30BE4EED2FCC8BD200ED4307 /* Sources */,
 				30BE4EEE2FCC8BD200ED4307 /* Frameworks */,
 				30BE4EEF2FCC8BD200ED4307 /* Resources */,
@@ -73,12 +411,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				30BE4EF32FCC8BD200ED4307 /* 195VexoriaDream */,
-			);
 			name = 195VexoriaDream;
-			packageProductDependencies = (
-			);
 			productName = 195VexoriaDream;
 			productReference = 30BE4EF12FCC8BD200ED4307 /* 195VexoriaDream.app */;
 			productType = "com.apple.product-type.application";
@@ -99,6 +432,7 @@
 				};
 			};
 			buildConfigurationList = 30BE4EEC2FCC8BD200ED4307 /* Build configuration list for PBXProject "195VexoriaDream" */;
+			compatibilityVersion = "Xcode 15.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -106,8 +440,6 @@
 				Base,
 			);
 			mainGroup = 30BE4EE82FCC8BD200ED4307;
-			minimizedProjectReferenceProxies = 1;
-			preferredProjectObjectVersion = 77;
 			productRefGroup = 30BE4EF22FCC8BD200ED4307 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -122,24 +454,121 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				30BE50CE2FCCDEBB00ED4307 /* privacy_policy.md in Resources */,
+				30BE50CF2FCCDEBB00ED4307 /* Assets.xcassets in Resources */,
+				30BE50D12FCCDEBB00ED4307 /* LaunchScreen.storyboard in Resources */,
+				30BE50D22FCCDEBB00ED4307 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		924F532634B6CD3EDABB11C2 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-195VexoriaDream-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		30BE4EED2FCC8BD200ED4307 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				30BE50D32FCCDEBB00ED4307 /* AppCells.swift in Sources */,
+				30BE50D42FCCDEBB00ED4307 /* AppDesignSystem.swift in Sources */,
+				30BE50D52FCCDEBB00ED4307 /* AchievementBannerView.swift in Sources */,
+				30BE50D62FCCDEBB00ED4307 /* AppBackgroundView.swift in Sources */,
+				30BE50D72FCCDEBB00ED4307 /* FloatingActionButton.swift in Sources */,
+				30BE50D82FCCDEBB00ED4307 /* ShakeEffect.swift in Sources */,
+				30BE50D92FCCDEBB00ED4307 /* ShareSheet.swift in Sources */,
+				30BE50DA2FCCDEBB00ED4307 /* SuccessOverlay.swift in Sources */,
+				30BE50DB2FCCDEBB00ED4307 /* AppExternalLink.swift in Sources */,
+				30BE50DC2FCCDEBB00ED4307 /* Achievement.swift in Sources */,
+				30BE50DD2FCCDEBB00ED4307 /* Book.swift in Sources */,
+				30BE50DE2FCCDEBB00ED4307 /* Note.swift in Sources */,
+				30BE50DF2FCCDEBB00ED4307 /* NoteFilter.swift in Sources */,
+				30BE50E02FCCDEBB00ED4307 /* NoteTemplate.swift in Sources */,
+				30BE50E12FCCDEBB00ED4307 /* ReadingSession.swift in Sources */,
+				30BE50E22FCCDEBB00ED4307 /* Theme.swift in Sources */,
+				30BE50E32FCCDEBB00ED4307 /* ThemeNote.swift in Sources */,
+				30BE50E42FCCDEBB00ED4307 /* TabRouter.swift in Sources */,
+				30BE50E52FCCDEBB00ED4307 /* NotificationNames.swift in Sources */,
+				30BE50E62FCCDEBB00ED4307 /* ExportService.swift in Sources */,
+				30BE50E72FCCDEBB00ED4307 /* FeedbackService.swift in Sources */,
+				30BE50E82FCCDEBB00ED4307 /* AppStorage.swift in Sources */,
+				30BE50E92FCCDEBB00ED4307 /* AchievementsGridView.swift in Sources */,
+				30BE50EA2FCCDEBB00ED4307 /* BookNotesView.swift in Sources */,
+				30BE50EB2FCCDEBB00ED4307 /* BookNotesViewModel.swift in Sources */,
+				30BE50EC2FCCDEBB00ED4307 /* NoteEditorView.swift in Sources */,
+				30BE50ED2FCCDEBB00ED4307 /* NoteFilterSheet.swift in Sources */,
+				30BE50EE2FCCDEBB00ED4307 /* NotesContainerView.swift in Sources */,
+				30BE50EF2FCCDEBB00ED4307 /* InsightsView.swift in Sources */,
+				30BE50F02FCCDEBB00ED4307 /* InsightsViewModel.swift in Sources */,
+				30BE50F12FCCDEBB00ED4307 /* ThemeDetailView.swift in Sources */,
+				30BE50F22FCCDEBB00ED4307 /* BookDetailView.swift in Sources */,
+				30BE50F32FCCDEBB00ED4307 /* BookEditorView.swift in Sources */,
+				30BE50F42FCCDEBB00ED4307 /* MyBooksView.swift in Sources */,
+				30BE50F52FCCDEBB00ED4307 /* MyBooksViewModel.swift in Sources */,
+				30BE50F62FCCDEBB00ED4307 /* OnboardingView.swift in Sources */,
+				30BE50F72FCCDEBB00ED4307 /* ReadingSessionView.swift in Sources */,
+				30BE50F82FCCDEBB00ED4307 /* ReadingSessionViewModel.swift in Sources */,
+				30BE50F92FCCDEBB00ED4307 /* PrivacyPolicyView.swift in Sources */,
+				30BE50FA2FCCDEBB00ED4307 /* SettingsView.swift in Sources */,
+				30BE50FB2FCCDEBB00ED4307 /* ThemeEditorView.swift in Sources */,
+				30BE50FC2FCCDEBB00ED4307 /* ThemeOrganizerView.swift in Sources */,
+				30BE50FD2FCCDEBB00ED4307 /* ThemeOrganizerViewModel.swift in Sources */,
+				30BE50FE2FCCDEBB00ED4307 /* MainTabView.swift in Sources */,
+				30BE50FF2FCCDEBB00ED4307 /* AppDelegate.swift in Sources */,
+				30BE51002FCCDEBB00ED4307 /* ContentView.swift in Sources */,
+				30BE51012FCCDEBB00ED4307 /* SceneDelegate.swift in Sources */,
+				30BE51022FCCDEBB00ED4307 /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXVariantGroup section */
+		30BE50C82FCCDEBB00ED4307 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				30BE50C72FCCDEBB00ED4307 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		30BE50CA2FCCDEBB00ED4307 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				30BE50C92FCCDEBB00ED4307 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		30BE4F052FCC8BD400ED4307 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 89BADB7025FB29A0F223C8CA /* Pods-195VexoriaDream.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -147,30 +576,39 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 195VexoriaDream/Info.plist;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.books";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-95VexoriaDream";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sul.v390r13dr36m;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
 		30BE4F062FCC8BD400ED4307 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 881D7319D1EE2D89F1A3751C /* Pods-195VexoriaDream.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -178,25 +616,33 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = 195VexoriaDream/Info.plist;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.books";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "home.-95VexoriaDream";
+				PRODUCT_BUNDLE_IDENTIFIER = com.sul.v390r13dr36m;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
