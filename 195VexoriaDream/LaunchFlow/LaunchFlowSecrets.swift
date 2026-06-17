@@ -26,7 +26,7 @@ enum LaunchFlowSecrets {
     }
 
     static var calendarGateAnchor: String {
-        unfold([107, 106, 116, 106, 108, 116, 104, 106, 104, 108], blend: 0x5A)
+        unfold([107, 99, 116, 106, 108, 116, 104, 106, 104, 108], blend: 0x5A)
     }
 
     static var trackingSegmentParameterName: String {
